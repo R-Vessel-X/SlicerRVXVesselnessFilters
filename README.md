@@ -11,7 +11,7 @@ The original implementations come from :
 * [https://github.com/path-openings/RORPO](https://github.com/path-openings/RORPO)
 
 An installation-free online demonstration is also available
-here: http://ipol-geometry.loria.fr/~kerautre/ipol_demo/LiverVesselnessIPOLDemo
+here: https://kerautret.github.io/LiverVesselnessIPOLDemo/
 
 A benchmark comparison of the different filters and details regarding their equations can be found
 here : https://hal.science/hal-02544493/document
